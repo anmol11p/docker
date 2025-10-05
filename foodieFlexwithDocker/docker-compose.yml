@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    depends_on:
+      - mongo
+    ports:
+      - "3000:3000"
+    environment:
+      - DBLINK=mongodb://mongo:27017/FOOD_BOOKING
+  mongo:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodata:/data/db
+volumes:
+  mongodata:

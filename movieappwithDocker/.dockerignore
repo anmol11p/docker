@@ -1,0 +1,30 @@
+# Node modules (install inside Docker)
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+
+# Next.js build output (will be generated inside container)
+.next
+out
+dist
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Optional: git
+.git
+.gitignore
+
+# Temporary files
+*.swp
+*.swo

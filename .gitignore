@@ -1,0 +1,12 @@
+# VSCode settings
+.vscode/
+
+# Node modules
+node_modules/
+
+# MySQL runtime files
+nodejswithsql/mysql-data/mysql.sock
+nodejswithsql/mysql-data/*
+
+# Keep this placeholder for git tracking
+!nodejswithsql/mysql-data/.gitkeep
